@@ -1,0 +1,30 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "/Users/saurabh/Developer/C++/C++ Neural Network/build",
+	"dir-cur-src" : "/Users/saurabh/Developer/C++/C++ Neural Network",
+	"dir-top-bld" : "/Users/saurabh/Developer/C++/C++ Neural Network/build",
+	"dir-top-src" : "/Users/saurabh/Developer/C++/C++ Neural Network",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"/Users/saurabh/Developer/C++/C++ Neural Network"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "/Users/saurabh/Developer/C++/C++ Neural Network/build/CMakeFiles/main.dir",
+	"sources" : 
+	{
+		"CMakeFiles/main.dir/src/main.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/Users/saurabh/Developer/C++/C++ Neural Network/src/main.cpp"
+		}
+	}
+}
