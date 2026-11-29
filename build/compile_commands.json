@@ -1,8 +1,14 @@
 [
 {
   "directory": "/Users/saurabh/Developer/C++/C++ Neural Network/build",
-  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15 -I\"/Users/saurabh/Developer/C++/C++ Neural Network\" -g -std=c++20 -arch arm64 -fmodules-ts -fmodule-mapper=CMakeFiles/main.dir/src/main.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/main.dir/src/main.cpp.o -c \"/Users/saurabh/Developer/C++/C++ Neural Network/src/main.cpp\"",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15 -I\"/Users/saurabh/Developer/C++/C++ Neural Network/include\" -g -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -fmodules-ts -fmodule-mapper=CMakeFiles/main.dir/src/main.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/main.dir/src/main.cpp.o -c \"/Users/saurabh/Developer/C++/C++ Neural Network/src/main.cpp\"",
   "file": "/Users/saurabh/Developer/C++/C++ Neural Network/src/main.cpp",
   "output": "/Users/saurabh/Developer/C++/C++ Neural Network/build/CMakeFiles/main.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/saurabh/Developer/C++/C++ Neural Network/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15 -I\"/Users/saurabh/Developer/C++/C++ Neural Network/include\" -g -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -fmodules-ts -fmodule-mapper=CMakeFiles/main.dir/src/Matrix.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/main.dir/src/Matrix.cpp.o -c \"/Users/saurabh/Developer/C++/C++ Neural Network/src/Matrix.cpp\"",
+  "file": "/Users/saurabh/Developer/C++/C++ Neural Network/src/Matrix.cpp",
+  "output": "/Users/saurabh/Developer/C++/C++ Neural Network/build/CMakeFiles/main.dir/src/Matrix.cpp.o"
 }
 ]

@@ -14,13 +14,18 @@
 	"forward-modules-from-target-dirs" : [],
 	"include-dirs" : 
 	[
-		"/Users/saurabh/Developer/C++/C++ Neural Network"
+		"/Users/saurabh/Developer/C++/C++ Neural Network/include"
 	],
 	"language" : "CXX",
 	"linked-target-dirs" : [],
 	"module-dir" : "/Users/saurabh/Developer/C++/C++ Neural Network/build/CMakeFiles/main.dir",
 	"sources" : 
 	{
+		"CMakeFiles/main.dir/src/Matrix.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/Users/saurabh/Developer/C++/C++ Neural Network/src/Matrix.cpp"
+		},
 		"CMakeFiles/main.dir/src/main.cpp.o" : 
 		{
 			"language" : "CXX",

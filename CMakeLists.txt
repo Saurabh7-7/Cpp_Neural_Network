@@ -13,6 +13,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 add_executable(
     main
     src/main.cpp
+    src/Matrix.cpp
 )
 target_include_directories(
     main PRIVATE
@@ -20,6 +21,7 @@ target_include_directories(
 )
 
 target_compile_options(
+    main PRIVATE
     -Wall
     -Wextra
     -Wpedantic

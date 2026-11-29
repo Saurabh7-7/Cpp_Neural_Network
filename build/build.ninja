@@ -52,8 +52,8 @@ build cmake_object_order_depends_target_main: phony || .
 build CMakeFiles/main.dir/src/main.cpp.o.ddi: CXX_SCAN__main_Debug /Users/saurabh/Developer/C++/C++$ Neural$ Network/src/main.cpp || cmake_object_order_depends_target_main
   DEP_FILE = CMakeFiles/main.dir/src/main.cpp.o.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles/main.dir/src/main.cpp.o.ddi
-  FLAGS = -g -std=c++20 -arch arm64
-  INCLUDES = -I"/Users/saurabh/Developer/C++/C++ Neural Network"
+  FLAGS = -g -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic
+  INCLUDES = -I"/Users/saurabh/Developer/C++/C++ Neural Network/include"
   OBJ_FILE = CMakeFiles/main.dir/src/main.cpp.o
   PREPROCESSED_OUTPUT_FILE = CMakeFiles/main.dir/src/main.cpp.o.ddi.i
 
@@ -61,14 +61,33 @@ build CMakeFiles/main.dir/src/main.cpp.o: CXX_COMPILER__main_scanned_Debug /User
   CONFIG = Debug
   DEP_FILE = CMakeFiles/main.dir/src/main.cpp.o.d
   DYNDEP_MODULE_MAP_FILE = CMakeFiles/main.dir/src/main.cpp.o.modmap
-  FLAGS = -g -std=c++20 -arch arm64
-  INCLUDES = -I"/Users/saurabh/Developer/C++/C++ Neural Network"
+  FLAGS = -g -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic
+  INCLUDES = -I"/Users/saurabh/Developer/C++/C++ Neural Network/include"
   OBJECT_DIR = CMakeFiles/main.dir
   OBJECT_FILE_DIR = CMakeFiles/main.dir/src
   TARGET_SUPPORT_DIR = CMakeFiles/main.dir
   dyndep = CMakeFiles/main.dir/CXX.dd
 
-build CMakeFiles/main.dir/CXX.dd | CMakeFiles/main.dir/CXXModules.json CMakeFiles/main.dir/src/main.cpp.o.modmap: CXX_DYNDEP__main_Debug CMakeFiles/main.dir/src/main.cpp.o.ddi | /Users/saurabh/Developer/C++/C++$ Neural$ Network/build/CMakeFiles/main.dir/CXXDependInfo.json
+build CMakeFiles/main.dir/src/Matrix.cpp.o.ddi: CXX_SCAN__main_Debug /Users/saurabh/Developer/C++/C++$ Neural$ Network/src/Matrix.cpp || cmake_object_order_depends_target_main
+  DEP_FILE = CMakeFiles/main.dir/src/Matrix.cpp.o.ddi.d
+  DYNDEP_INTERMEDIATE_FILE = CMakeFiles/main.dir/src/Matrix.cpp.o.ddi
+  FLAGS = -g -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic
+  INCLUDES = -I"/Users/saurabh/Developer/C++/C++ Neural Network/include"
+  OBJ_FILE = CMakeFiles/main.dir/src/Matrix.cpp.o
+  PREPROCESSED_OUTPUT_FILE = CMakeFiles/main.dir/src/Matrix.cpp.o.ddi.i
+
+build CMakeFiles/main.dir/src/Matrix.cpp.o: CXX_COMPILER__main_scanned_Debug /Users/saurabh/Developer/C++/C++$ Neural$ Network/src/Matrix.cpp | CMakeFiles/main.dir/src/Matrix.cpp.o.modmap || cmake_object_order_depends_target_main CMakeFiles/main.dir/CXX.dd
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/main.dir/src/Matrix.cpp.o.d
+  DYNDEP_MODULE_MAP_FILE = CMakeFiles/main.dir/src/Matrix.cpp.o.modmap
+  FLAGS = -g -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic
+  INCLUDES = -I"/Users/saurabh/Developer/C++/C++ Neural Network/include"
+  OBJECT_DIR = CMakeFiles/main.dir
+  OBJECT_FILE_DIR = CMakeFiles/main.dir/src
+  TARGET_SUPPORT_DIR = CMakeFiles/main.dir
+  dyndep = CMakeFiles/main.dir/CXX.dd
+
+build CMakeFiles/main.dir/CXX.dd | CMakeFiles/main.dir/CXXModules.json CMakeFiles/main.dir/src/main.cpp.o.modmap CMakeFiles/main.dir/src/Matrix.cpp.o.modmap: CXX_DYNDEP__main_Debug CMakeFiles/main.dir/src/main.cpp.o.ddi CMakeFiles/main.dir/src/Matrix.cpp.o.ddi | /Users/saurabh/Developer/C++/C++$ Neural$ Network/build/CMakeFiles/main.dir/CXXDependInfo.json
 
 
 # =============================================================================
@@ -78,7 +97,7 @@ build CMakeFiles/main.dir/CXX.dd | CMakeFiles/main.dir/CXXModules.json CMakeFile
 #############################################
 # Link the executable main
 
-build main: CXX_EXECUTABLE_LINKER__main_Debug CMakeFiles/main.dir/src/main.cpp.o
+build main: CXX_EXECUTABLE_LINKER__main_Debug CMakeFiles/main.dir/src/main.cpp.o CMakeFiles/main.dir/src/Matrix.cpp.o
   CONFIG = Debug
   FLAGS = -g -arch arm64
   LINK_FLAGS = -Wl,-search_paths_first -Wl,-headerpad_max_install_names
