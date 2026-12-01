@@ -2,7 +2,7 @@
 
 
 #include<iostream>
-#include <cstddef>
+#include <functional>
 #include<vector>
 //using namespace std;
 
@@ -17,7 +17,7 @@ class Matrix{
         Matrix(size_t rows, size_t cols, bool random);
 
         float& operator()(size_t i,size_t j);
-
+        Matrix apply(std::function <float(float f)>const);
         Matrix matmul(const Matrix& other)const;
         Matrix hadamard(const Matrix& other)const;
         Matrix transpose() const;
